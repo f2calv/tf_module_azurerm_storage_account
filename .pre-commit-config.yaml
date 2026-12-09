@@ -51,12 +51,12 @@ repos:
   hooks:
   - id: check-json5
 - repo: https://github.com/igorshubovych/markdownlint-cli
-  rev: v0.50.0
+  rev: v0.50.1
   hooks:
   - id: markdownlint
     args: ["--disable", "MD013", "--disable", "MD034", "--"]
 - repo: https://github.com/terraform-docs/terraform-docs
-  rev: v0.24.0
+  rev: v0.25.1
   hooks:
   - id: terraform-docs-go
     args: ["--config", ".terraform-docs.yml", "src"]
